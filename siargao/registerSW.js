@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/phinder-app/siargao/sw.js', { scope: '/phinder-app/siargao/' })})}
